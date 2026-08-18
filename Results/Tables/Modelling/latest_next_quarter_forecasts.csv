@@ -1,0 +1,16 @@
+reference_end,target_reference_end,region_code,region_name,geography_level,unemployment_rate_t,forecast_unemployment_rate,selected_model,forecast_change
+2026-03-31,2026-06-30,E12000007,London,English Region,7.2736546217422,7.2736546217422,Persistence Baseline,0.0
+2026-03-31,2026-06-30,E12000003,Yorkshire and the Humber,English Region,5.772704066640533,5.772704066640533,Persistence Baseline,0.0
+2026-03-31,2026-06-30,E12000001,North East,English Region,5.4575777138594015,5.4575777138594015,Persistence Baseline,0.0
+2026-03-31,2026-06-30,E12000004,East Midlands,English Region,5.454847337537098,5.454847337537098,Persistence Baseline,0.0
+2026-03-31,2026-06-30,E12000005,West Midlands,English Region,5.43354468723843,5.43354468723843,Persistence Baseline,0.0
+2026-03-31,2026-06-30,E92000001,England,Country,5.19257299532324,5.19257299532324,Persistence Baseline,0.0
+2026-03-31,2026-06-30,K03000001,Great Britain,UK Aggregate,5.064849141849941,5.064849141849941,Persistence Baseline,0.0
+2026-03-31,2026-06-30,K02000001,United Kingdom,UK Aggregate,4.98880842676805,4.98880842676805,Persistence Baseline,0.0
+2026-03-31,2026-06-30,E12000002,North West,English Region,4.909900005258472,4.909900005258472,Persistence Baseline,0.0
+2026-03-31,2026-06-30,E12000009,South West,English Region,4.451837613549954,4.451837613549954,Persistence Baseline,0.0
+2026-03-31,2026-06-30,S92000003,Scotland,Country,4.424646825095913,4.424646825095913,Persistence Baseline,0.0
+2026-03-31,2026-06-30,E12000006,East of England,English Region,4.156700235738587,4.156700235738587,Persistence Baseline,0.0
+2026-03-31,2026-06-30,E12000008,South East,English Region,3.758506148381589,3.758506148381589,Persistence Baseline,0.0
+2026-03-31,2026-06-30,W92000004,Wales,Country,3.649283595821752,3.649283595821752,Persistence Baseline,0.0
+2026-03-31,2026-06-30,N92000002,Northern Ireland,Country,2.0540242470285803,2.0540242470285803,Persistence Baseline,0.0

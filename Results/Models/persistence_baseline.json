@@ -1,0 +1,4 @@
+{
+  "model": "Persistence Baseline",
+  "rule": "Predict next-quarter unemployment rate as the current-quarter unemployment rate."
+}

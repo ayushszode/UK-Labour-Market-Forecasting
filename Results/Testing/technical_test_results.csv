@@ -1,0 +1,13 @@
+Test ID,Requirement,Status,Evidence
+T01,All required project files exist.,PASS,Missing files: none
+T02,The integrated dataset has one row per quarter and geography.,PASS,Duplicate quarter-region rows: 0
+T03,The integrated dataset contains the expected 41 quarters and 15 geographies.,PASS,Quarter periods: 41; geographies: 15; rows: 615
+T04,Every prediction target refers to a future quarter.,PASS,All target_reference_end values are later than reference_end.
+T05,"Training, validation and test periods are strictly chronological.",PASS,Train ends 2022-12-31; validation starts 2023-03-31 and ends 2024-12-31; test starts 2025-03-31.
+T06,No quarter-region record appears in more than one data split.,PASS,Overlapping split keys: 0
+T07,The selected model produces a prediction for every test row.,PASS,Test rows: 60; prediction rows: 60; missing predictions: 0
+T08,Five forecasting models are compared on validation data.,PASS,Models compared: 5
+T09,Latest forecasts exist for all 15 geographies.,PASS,Forecast rows: 15; missing forecast values: 0
+T10,The Streamlit dashboard application has valid Python syntax.,PASS,Dashboard/app.py passed Python syntax compilation.
+T11,The dashboard includes all five required user-facing sections.,PASS,Missing pages: none
+T12,A saved selected-model artefact exists.,PASS,Saved model artefact(s): ['persistence_baseline.json']
